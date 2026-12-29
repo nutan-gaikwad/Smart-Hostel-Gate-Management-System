@@ -20,3 +20,11 @@
 
 7. **US-7:**
    *As a rector, I want to manage user accounts so that only authorized staff can access the system.*
+
+
+ACCEPTANCE CRITERIA
+
+1. ""US-1:User Login""
+ "Given the authorized user is on the login page."
+ "when the user enters a valid username and password."
+ "then the system should allow the user to log in according to their role."
