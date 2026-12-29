@@ -22,7 +22,7 @@
    *As a rector, I want to manage user accounts so that only authorized staff can access the system.*
 
 
-ACCEPTANCE CRITERIA
+**ACCEPTANCE CRITERIA**
 
 1.**US-1:User Login**
  Given the authorized user is on the login page.
